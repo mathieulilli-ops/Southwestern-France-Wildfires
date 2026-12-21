@@ -23,6 +23,10 @@ Author: Mathieu Lilli
 
 [Read the full research paper (PDF)](Southwestern_France_Wildfires_Report.pdf)
 
+## Presentation Video
+
+[Watch the project presentation (15 minutes)](LIEN_ONEDRIVE)
+
 ## Project Overview
 
 This project investigates the relationship between environmental conditions and final wildfire burned areas in southwestern France (Nouvelle-Aquitaine and Occitanie) over the period 2016–2026.
