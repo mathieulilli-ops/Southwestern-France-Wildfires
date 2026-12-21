@@ -154,6 +154,91 @@ No access to the author's personal Google Drive is required.
 
 Interactive visualizations should be explored in a running notebook environment rather than exclusively through GitHub's static notebook preview.
 
+### Running the Notebooks in Nuvolos
+
+The project was tested in the Nuvolos environment provided for the
+Advanced Data Analytics course, using Python 3.12 and an isolated
+Python virtual environment.
+
+Open a terminal in Nuvolos and execute:
+
+```bash
+cd /files
+git clone https://github.com/mathieulilli-ops/Southwestern-France-Wildfires.git
+cd Southwestern-France-Wildfires
+
+python -m venv /tmp/wildfire-test-env
+
+/tmp/wildfire-test-env/bin/python -m pip install -r requirements.txt
+
+/tmp/wildfire-test-env/bin/python -m ipykernel install --user \
+    --name wildfire-test \
+    --display-name "Python (Wildfire test)"
+```
+
+If the repository has already been cloned, skip the cloning step.
+
+Open the desired notebook in JupyterLab and select the
+**Python (Wildfire test)** kernel.
+
+If the notebook's working directory is not the repository root,
+execute the following command in a temporary setup cell:
+
+```python
+%cd /files/Southwestern-France-Wildfires
+```
+
+Then execute all original notebook cells sequentially.
+
+The interactive applications in notebooks 07 and 08 have been
+adapted to support both Google Colab and JupyterLab.
+
+### Computational Requirements and Execution Time
+
+The project can be executed using the standard Nuvolos workspace
+provided by the course. No additional paid computing resources,
+specialized hardware or GPU are required for the tested workflow.
+
+Internet access and several gigabytes of free disk space are
+required when downloading and extracting the original geographical
+datasets.
+
+Approximate execution times:
+
+| Stage | Estimated running time |
+|---|---|
+| Environment setup and package installation | 1–5 minutes |
+| Notebook 01 using the published weather dataset | Less than 1 minute, excluding initial downloads |
+| Notebook 02 including geographical data processing | Approximately 5 minutes |
+| Notebook 03 | Approximately 1 minute |
+| Notebooks 04–08 | Generally a few minutes in total |
+| Complete workflow using the published weather dataset | Approximately 10–20 minutes |
+
+These estimates depend on the available computational resources,
+internet connection and whether the required files have already
+been downloaded. Retrieving all historical weather observations
+from the API may take considerably longer.
+
+### Reproducibility Validation
+
+All eight notebooks were executed in an isolated Python
+environment on Nuvolos, independently of Google Colab.
+
+The following dataset dimensions were reproduced:
+
+- Dataset enriched with road network variables: 4,991 observations
+  and 20 columns, with no missing values.
+- Final warm-season dataset: 411 observations and 21 columns,
+  with no missing values.
+
+The predictive modelling results were essentially identical to
+those obtained in Google Colab, with a negligible numerical
+difference in the initial Random Forest MAE.
+
+The reproducibility test used the published meteorological dataset
+rather than repeating the complete historical weather API
+collection process.
+
 ## Main Findings
 
 The supervised learning models highlight the difficulty of accurately predicting final burned areas using the selected explanatory variables alone.
