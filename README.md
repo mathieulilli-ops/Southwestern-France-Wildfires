@@ -18,8 +18,8 @@ Author: Mathieu Lilli
 ## Research Question
 
 > **Is it possible to predict the final burned area of a warm-season wildfire in southwestern France, using pre-fire weather, hydrological conditions and road network density?**
->
-> ## Research Paper
+
+## Research Paper
 
 [Read the full research paper (PDF)](Southwestern_France_Wildfires_Report.pdf)
 
