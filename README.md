@@ -192,7 +192,7 @@ execute the following command in a temporary setup cell:
 %cd /files/Southwestern-France-Wildfires
 ```
 
-Then execute all original notebook cells sequentially.
+Then execute all original notebook cells.
 
 The interactive applications in notebooks 07 and 08 have been
 adapted to support both Google Colab and JupyterLab.
