@@ -15,6 +15,10 @@ Author: Mathieu Lilli
   </tr>
 </table>
 
+## Research Question
+
+> **Is it possible to predict the final burned area of a warm-season wildfire in southwestern France, using pre-fire weather, hydrological conditions and road network density?**
+
 ## Project Overview
 
 This project investigates the relationship between environmental conditions and final wildfire burned areas in southwestern France (Nouvelle-Aquitaine and Occitanie) over the period 2016–2026.
