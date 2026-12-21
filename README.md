@@ -158,9 +158,3 @@ These findings highlight potentially relevant indicators for wildfire monitoring
 ChatGPT was used as a coding assistant during the development of this project, notably for implementation, debugging, code organization, visualization and reproducibility.
 
 The respective contributions of Mathieu Lilli and ChatGPT are documented in the code attribution comments throughout the notebooks and the shared utility module.
-
-## Author
-
-Mathieu Lilli  
-HEC Lausanne — University of Lausanne  
-Advanced Data Analytics, 2026
