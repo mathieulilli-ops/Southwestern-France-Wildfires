@@ -25,7 +25,7 @@ Author: Mathieu Lilli
 
 ## Presentation Video
 
-[Watch the project presentation (15 minutes)](LIEN_ONEDRIVE)
+[Watch the project presentation (15 minutes)](https://1drv.ms/v/c/f31ef07a8e3da47c/IQBeVt1fi_L4S6Ok4mIOSjaXAZX5-G77bOxzIzJQyWP-Wbg?e=awF3aQ)
 
 ## Project Overview
 
