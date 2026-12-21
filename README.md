@@ -5,8 +5,11 @@
 HEC Lausanne, University of Lausanne  
 Author: Mathieu Lilli
 
-![Wildfire landscape](assets/wildfire_banner.jpg)
-<p align="right"><sub>© Maximilien Lamy</sub></p>
+<p align="center">
+  <img src="assets/wildfire_banner.jpg" width="70%" alt="Wildfire landscape">
+  <br>
+  <sub>© Maximilien Lamy</sub>
+</p>
 
 ## Project Overview
 
