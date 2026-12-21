@@ -5,6 +5,8 @@
 HEC Lausanne, University of Lausanne  
 Author: Mathieu Lilli
 
+![Wildfire landscape](assets/wildfire_banner.jpg)
+
 ## Project Overview
 
 This project investigates the relationship between environmental conditions and final wildfire burned areas in southwestern France (Nouvelle-Aquitaine and Occitanie) over the period 2016–2026.
